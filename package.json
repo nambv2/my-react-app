@@ -25,9 +25,9 @@
     "vite": "^7.2.4"
   },
   "publishConfig": {
-    "registry": "http://localhost:8081/repository/npm-snapshots-msb/"
+    "registry": "http://localhost:8081/repository/npm-snapshots/"
   },
   "releasePublishConfig": {
-    "registry": "http://localhost:8081/repository/npm-releases-msb/"
+    "registry": "http://localhost:8081/repository/npm-releases/"
   }
 }

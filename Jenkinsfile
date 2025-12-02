@@ -1,9 +1,9 @@
 pipeline {
     agent any
-    tools {
-        // Replace 'MyNodeJS' with the name you gave your NodeJS installation in Global Tool Configuration
-        nodejs 'MyNodeJS' 
-    }
+    // tools {
+    //     // Replace 'MyNodeJS' with the name you gave your NodeJS installation in Global Tool Configuration
+    //     nodejs 'MyNodeJS' 
+    // }
     stages {
         stage('Build') {
             steps {
