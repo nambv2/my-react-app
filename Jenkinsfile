@@ -1,5 +1,13 @@
 pipeline {
-    agent any
+    agent {
+        docker {
+            image 'node:lts-buster-slim'
+            args '-p 3000:3000'
+        }
+    }
+    environment {
+        CI = 'true'
+    }
     // tools {
     //     // Replace 'MyNodeJS' with the name you gave your NodeJS installation in Global Tool Configuration
     //     nodejs 'MyNodeJS' 
